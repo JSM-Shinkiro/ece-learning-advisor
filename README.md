@@ -8,7 +8,7 @@ ECE Learning Advisor teaches how retrieval works by connecting interactive ranki
 
 [Open the live application](https://ece-learning-advisor-p07.streamlit.app/)
 
-**Demo video** will be linked here after the recording is published.
+[Watch the final project demo video](https://youtu.be/SZ-mOdyXJPU)
 
 ![Advisor inspector showing topic and Gemini cosine ranks and scores for seven course and resource overviews.](docs/final/figures/advisor-gemini-comparison.png)
 
